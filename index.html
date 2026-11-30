@@ -3,63 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deutsch A2 · Interaktive Lesetexte</title>
+<title>Deutsch A2 · Lesetexte</title>
 <style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #f3f7f5; color: #193b37; font: 1rem/1.55 system-ui, sans-serif; }
-  main { max-width: 72rem; margin: auto; padding: 2rem 1rem; }
-  h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
-  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: .75rem; padding: 0; list-style: none; }
-  a { display: flex; align-items: baseline; gap: .7rem; min-height: 44px; height: 100%; padding: .75rem 1rem; background: white; border: 1px solid #ccddd7; border-radius: .65rem; color: #075646; text-decoration: none; }
-  a:hover { text-decoration: underline; border-color: #126b59; }
-  a:focus-visible { outline: 3px solid #126b59; outline-offset: 2px; }
-  span { font-weight: 700; }
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#18273b;--muted:#4e5d70;--line:#dce3ed}
+body{margin:0;background:#f6f8fb;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:74rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{background:var(--tint);border-top:.45rem solid var(--accent);border-radius:1rem;padding:clamp(1.25rem,4vw,3rem)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,6vw,3.65rem);line-height:1.1;overflow-wrap:anywhere}
+h2{font-size:clamp(1.25rem,3vw,1.65rem);line-height:1.25}h3{font-size:1.05rem;line-height:1.35}
+.brand{font-weight:700;color:var(--accent);margin-bottom:.35rem}
+header p:last-child{margin-top:.65rem;color:var(--muted)}
+nav,.links{display:flex;gap:.5rem;flex-wrap:wrap}nav{margin:1.35rem 0}
+a{color:var(--accent);text-underline-offset:.18em}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav a,.links a,.module-link{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .75rem;border:1px solid var(--line);border-radius:.5rem;background:white;font-weight:650}
+.block{margin-top:1.75rem;scroll-margin-top:1rem}.block h2{margin-bottom:.7rem}.module-link{margin-bottom:.75rem}
+.grid,.rows{display:grid;gap:.75rem}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))}
+.item,.tile{background:white;border:1px solid var(--line);border-radius:.75rem;min-width:0;scroll-margin-top:1rem}
+.item{padding:1rem}.item:target,.block:target{outline:3px solid var(--accent);outline-offset:4px}
+.item .tag{display:inline-block;background:var(--tint);color:var(--accent);font-weight:750;border-radius:.35rem;padding:.14rem .45rem;margin-bottom:.45rem}
+.item>a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+.tile{display:block;padding:1.15rem;text-decoration:none;border-top:.3rem solid var(--accent)}
+.tile:hover,.item a:hover,nav a:hover,.module-link:hover{background:var(--tint)}.tile h2{margin:.35rem 0}.tile p{color:var(--muted)}
+.icon{display:inline-grid;place-items:center;min-width:2.6rem;height:2.6rem;border-radius:.55rem;background:var(--tint);color:var(--accent);font-size:1.35rem}
+header .icon{background:white;margin-bottom:.6rem}
+.clip{padding-top:.85rem}.clip+.clip{margin-top:.65rem;border-top:1px solid var(--line)}.links{margin-top:.35rem}
+.course .item{border-left:.3rem solid var(--accent)}
+.check .item{display:grid;grid-template-columns:4rem minmax(0,1fr) auto;align-items:center;gap:.75rem}.check .tag{margin:0;width:max-content}
+.graphic .item h3{background:var(--tint);margin:.1rem -.3rem .3rem;padding:.6rem;border-radius:.45rem}
+.mission .item{border-top:.3rem solid var(--accent)}.mission .tag{border-radius:2rem}
+.read .item{border-left:.3rem double var(--accent)}.read h3{font-family:Georgia,serif;font-size:1.25rem}
+.audio .clip{border-left:.2rem solid var(--accent);padding-left:.7rem}
+.shadow .clip{background:var(--tint);padding:.65rem;border-radius:.45rem}.shadow .clip+.clip{border-top:0}
+.master .grid{margin-top:1.35rem}
+@media(max-width:36rem){.check .item{grid-template-columns:auto 1fr}.check .item>a{grid-column:2}}
 </style>
 </head>
-<body><main>
-  <h1>Deutsch A2 · Interaktive Lesetexte</h1>
-  <p>Wähle eine Lektion, um den Lesetext und die Übungen zu öffnen.</p>
-  <ul>
-    <li id="L25"><a href="L25_Lesetext_Interaktiv.html"><span>L25</span> Mein erster Tag im Fotokurs</a></li>
-    <li id="L26"><a href="L26_Lesetext_Interaktiv.html"><span>L26</span> Früher war mein Arbeitsweg ganz anders</a></li>
-    <li id="L27"><a href="L27_Lesetext_Interaktiv.html"><span>L27</span> Der Ausflug begann am falschen Bahnhof</a></li>
-    <li id="L28"><a href="L28_Lesetext_Interaktiv.html"><span>L28</span> Zwei Stimmen zum Sprachcafé</a></li>
-    <li id="L29"><a href="L29_Lesetext_Interaktiv.html"><span>L29</span> Zwei neue Gesichter im Sprachcafé</a></li>
-    <li id="L30"><a href="L30_Lesetext_Interaktiv.html"><span>L30</span> Was fehlt noch für den Spieleabend?</a></li>
-    <li id="L31"><a href="L31_Lesetext_Interaktiv.html"><span>L31</span> Der Sonntag im Familienzentrum</a></li>
-    <li id="L32"><a href="L32_Lesetext_Interaktiv.html"><span>L32</span> Ein Fotoabend mit Raumwechsel</a></li>
-    <li id="L33"><a href="L33_Lesetext_Interaktiv.html"><span>L33</span> Besuch in der WG</a></li>
-    <li id="L34"><a href="L34_Lesetext_Interaktiv.html"><span>L34</span> Ein Arbeitsplatz im Wohnzimmer</a></li>
-    <li id="L35"><a href="L35_Lesetext_Interaktiv.html"><span>L35</span> Karims erster Abend in der neuen Wohnung</a></li>
-    <li id="L36"><a href="L36_Lesetext_Interaktiv.html"><span>L36</span> Zwei Wohnangebote und eine Suchanfrage</a></li>
-    <li id="L37"><a href="L37_Lesetext_Interaktiv.html"><span>L37</span> Mein Morgen im Gästehaus</a></li>
-    <li id="L38"><a href="L38_Lesetext_Interaktiv.html"><span>L38</span> Ein ruhiger Sonntag statt Gartenarbeit</a></li>
-    <li id="L39"><a href="L39_Lesetext_Interaktiv.html"><span>L39</span> Kleine Schritte nach der Arbeit</a></li>
-    <li id="L40"><a href="L40_Lesetext_Interaktiv.html"><span>L40</span> Eine Terminänderung und eine Nachricht an den Kurs</a></li>
-    <li id="L41"><a href="L41_Lesetext_Interaktiv.html"><span>L41</span> Hilfe im Medienraum</a></li>
-    <li id="L42"><a href="L42_Lesetext_Interaktiv.html"><span>L42</span> Mittagspause im Bistro</a></li>
-    <li id="L43"><a href="L43_Lesetext_Interaktiv.html"><span>L43</span> Wer holt das Paket ab?</a></li>
-    <li id="L44"><a href="L44_Lesetext_Interaktiv.html"><span>L44</span> Der Staubsauger kommt zurück</a></li>
-    <li id="L45"><a href="L45_Lesetext_Interaktiv.html"><span>L45</span> Zwei Schüsseln sind beschädigt</a></li>
-    <li id="L46"><a href="L46_Lesetext_Interaktiv.html"><span>L46</span> Selmas erster Donnerstag im Team</a></li>
-    <li id="L47"><a href="L47_Lesetext_Interaktiv.html"><span>L47</span> Drei Wochen in der Gärtnerei</a></li>
-    <li id="L48"><a href="L48_Lesetext_Interaktiv.html"><span>L48</span> Mein erster Einsatz beim Stadtfest</a></li>
-    <li id="L49"><a href="L49_Lesetext_Interaktiv.html"><span>L49</span> Ein Ausflug, zwei Pläne</a></li>
-    <li id="L50"><a href="L50_Lesetext_Interaktiv.html"><span>L50</span> Arbeit und neue Kenntnisse</a></li>
-    <li id="L51"><a href="L51_Lesetext_Interaktiv.html"><span>L51</span> Welche Tasche gehört Elisa?</a></li>
-    <li id="L52"><a href="L52_Lesetext_Interaktiv.html"><span>L52</span> Eine leichte Jacke für Baos Fahrradtour</a></li>
-    <li id="L53"><a href="L53_Lesetext_Interaktiv.html"><span>L53</span> Eine Tasche für den Schwimmkurs</a></li>
-    <li id="L54"><a href="L54_Lesetext_Interaktiv.html"><span>L54</span> Pünktlich zur Schlossführung</a></li>
-    <li id="L55"><a href="L55_Lesetext_Interaktiv.html"><span>L55</span> Eine Maus für den Laptop</a></li>
-    <li id="L56"><a href="L56_Lesetext_Interaktiv.html"><span>L56</span> Ein Abend im Literaturhaus</a></li>
-    <li id="L57"><a href="L57_Lesetext_Interaktiv.html"><span>L57</span> Ein Tag in Lindenstadt</a></li>
-    <li id="L58"><a href="L58_Lesetext_Interaktiv.html"><span>L58</span> Ein Abschied für Pablo</a></li>
-    <li id="L59"><a href="L59_Lesetext_Interaktiv.html"><span>L59</span> Zwei Hotels für ein Theaterwochenende</a></li>
-    <li id="L60"><a href="L60_Lesetext_Interaktiv.html"><span>L60</span> Ein Sonntag mit Plan B</a></li>
-    <li id="L61"><a href="L61_Lesetext_Interaktiv.html"><span>L61</span> Die Einkaufsliste fürs Picknick</a></li>
-    <li id="L62"><a href="L62_Lesetext_Interaktiv.html"><span>L62</span> Ein neuer Termin für die Kursanmeldung</a></li>
-    <li id="L63"><a href="L63_Lesetext_Interaktiv.html"><span>L63</span> Unser erster Ausflug als Lerngruppe</a></li>
-    <li id="L64"><a href="L64_Lesetext_Interaktiv.html"><span>L64</span> Was wir nach dem A2-Kurs weiter üben</a></li>
-  </ul>
-</main></body>
+<body>
+<main class="read" style="--accent:#86501e;--tint:#fff5e8">
+<header><span class="icon" aria-hidden="true">▤</span><p class="brand">Deutsch A2</p><h1>Lesetexte</h1><p>Lesen und das Textverständnis prüfen</p></header>
+<nav aria-label="Module"><a href="#M1">L25–L28</a><a href="#M2">L29–L32</a><a href="#M3">L33–L36</a><a href="#M4">L37–L40</a><a href="#M5">L41–L45</a><a href="#M6">L46–L50</a><a href="#M7">L51–L55</a><a href="#M8">L56–L60</a><a href="#M9">L61–L64</a></nav><section class="block" id="M1"><h2>Modul 1 · Vergangenheit &amp; Erfahrungen</h2><div class="grid">
+<article class="item" id="L25"><span class="tag">L25</span><h3>Mein erster Tag im Fotokurs</h3><a href="L25_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L26"><span class="tag">L26</span><h3>Früher war mein Arbeitsweg ganz anders</h3><a href="L26_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L27"><span class="tag">L27</span><h3>Der Ausflug begann am falschen Bahnhof</h3><a href="L27_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L28"><span class="tag">L28</span><h3>Zwei Stimmen zum Sprachcafé</h3><a href="L28_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M2"><h2>Modul 2 · Personen &amp; Kontakte</h2><div class="grid">
+<article class="item" id="L29"><span class="tag">L29</span><h3>Zwei neue Gesichter im Sprachcafé</h3><a href="L29_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L30"><span class="tag">L30</span><h3>Was fehlt noch für den Spieleabend?</h3><a href="L30_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L31"><span class="tag">L31</span><h3>Der Sonntag im Familienzentrum</h3><a href="L31_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L32"><span class="tag">L32</span><h3>Ein Fotoabend mit Raumwechsel</h3><a href="L32_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M3"><h2>Modul 3 · Wohnung &amp; Bewegung</h2><div class="grid">
+<article class="item" id="L33"><span class="tag">L33</span><h3>Besuch in der WG</h3><a href="L33_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L34"><span class="tag">L34</span><h3>Ein Arbeitsplatz im Wohnzimmer</h3><a href="L34_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L35"><span class="tag">L35</span><h3>Karims erster Abend in der neuen Wohnung</h3><a href="L35_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L36"><span class="tag">L36</span><h3>Zwei Wohnangebote und eine Suchanfrage</h3><a href="L36_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M4"><h2>Modul 4 · Alltag &amp; Gesundheit</h2><div class="grid">
+<article class="item" id="L37"><span class="tag">L37</span><h3>Mein Morgen im Gästehaus</h3><a href="L37_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L38"><span class="tag">L38</span><h3>Ein ruhiger Sonntag statt Gartenarbeit</h3><a href="L38_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L39"><span class="tag">L39</span><h3>Kleine Schritte nach der Arbeit</h3><a href="L39_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L40"><span class="tag">L40</span><h3>Eine Terminänderung und eine Nachricht an den Kurs</h3><a href="L40_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M5"><h2>Modul 5 · Dativ, Service &amp; Reklamation</h2><div class="grid">
+<article class="item" id="L41"><span class="tag">L41</span><h3>Hilfe im Medienraum</h3><a href="L41_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L42"><span class="tag">L42</span><h3>Mittagspause im Bistro</h3><a href="L42_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L43"><span class="tag">L43</span><h3>Wer holt das Paket ab?</h3><a href="L43_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L44"><span class="tag">L44</span><h3>Der Staubsauger kommt zurück</h3><a href="L44_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L45"><span class="tag">L45</span><h3>Zwei Schüsseln sind beschädigt</h3><a href="L45_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M6"><h2>Modul 6 · Arbeit, Vergangenheit &amp; Suche</h2><div class="grid">
+<article class="item" id="L46"><span class="tag">L46</span><h3>Selmas erster Donnerstag im Team</h3><a href="L46_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L47"><span class="tag">L47</span><h3>Drei Wochen in der Gärtnerei</h3><a href="L47_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L48"><span class="tag">L48</span><h3>Mein erster Einsatz beim Stadtfest</h3><a href="L48_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L49"><span class="tag">L49</span><h3>Ein Ausflug, zwei Pläne</h3><a href="L49_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L50"><span class="tag">L50</span><h3>Arbeit und neue Kenntnisse</h3><a href="L50_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M7"><h2>Modul 7 · Beschreiben, Vergleichen &amp; Beraten</h2><div class="grid">
+<article class="item" id="L51"><span class="tag">L51</span><h3>Welche Tasche gehört Elisa?</h3><a href="L51_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L52"><span class="tag">L52</span><h3>Eine leichte Jacke für Baos Fahrradtour</h3><a href="L52_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L53"><span class="tag">L53</span><h3>Eine Tasche für den Schwimmkurs</h3><a href="L53_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L54"><span class="tag">L54</span><h3>Pünktlich zur Schlossführung</h3><a href="L54_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L55"><span class="tag">L55</span><h3>Eine Maus für den Laptop</h3><a href="L55_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M8"><h2>Modul 8 · Interessen, Fragen &amp; Freizeitplanung</h2><div class="grid">
+<article class="item" id="L56"><span class="tag">L56</span><h3>Ein Abend im Literaturhaus</h3><a href="L56_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L57"><span class="tag">L57</span><h3>Ein Tag in Lindenstadt</h3><a href="L57_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L58"><span class="tag">L58</span><h3>Ein Abschied für Pablo</h3><a href="L58_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L59"><span class="tag">L59</span><h3>Zwei Hotels für ein Theaterwochenende</h3><a href="L59_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L60"><span class="tag">L60</span><h3>Ein Sonntag mit Plan B</h3><a href="L60_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+<section class="block" id="M9"><h2>Modul 9 · Prüfungstraining &amp; Abschluss</h2><div class="grid">
+<article class="item" id="L61"><span class="tag">L61</span><h3>Die Einkaufsliste fürs Picknick</h3><a href="L61_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L62"><span class="tag">L62</span><h3>Ein neuer Termin für die Kursanmeldung</h3><a href="L62_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L63"><span class="tag">L63</span><h3>Unser erster Ausflug als Lerngruppe</h3><a href="L63_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+<article class="item" id="L64"><span class="tag">L64</span><h3>Was wir nach dem A2-Kurs weiter üben</h3><a href="L64_Lesetext_Interaktiv.html">Lesetext öffnen</a></article>
+</div></section>
+</main>
+</body>
 </html>
